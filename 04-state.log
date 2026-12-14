@@ -17,8 +17,8 @@ resource "docker_container" "nginx" {
         "/docker-entrypoint.sh",
     ]
     env                                         = []
-    hostname                                    = "371942c14a77"
-    id                                          = "371942c14a770ee2c297378c50b533eaf9c84a7eba65d12d96df652980ce926b"
+    hostname                                    = "0ce5f7aa9684"
+    id                                          = "0ce5f7aa9684dbf5d448c015944b2a146bffada67171da6f5bfde4ccf2b1c444"
     image                                       = "sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195d"
     init                                        = false
     ipc_mode                                    = "private"
@@ -38,7 +38,7 @@ resource "docker_container" "nginx" {
             ip_address                = "172.17.0.3"
             ip_prefix_length          = 16
             ipv6_gateway              = [90mnull[0m[0m
-            mac_address               = "02:9b:aa:e8:c0:a9"
+            mac_address               = "1a:6e:fb:d5:46:44"
             network_name              = "bridge"
         },
     ]

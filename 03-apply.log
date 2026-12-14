@@ -70,9 +70,9 @@ Changes to Outputs:
 docker_image.nginx: Creating...
 docker_image.nginx: Still creating... [00m10s elapsed]
 docker_image.nginx: Still creating... [00m20s elapsed]
-docker_image.nginx: Creation complete after 25s [id=sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195dnginx:latest]
+docker_image.nginx: Creation complete after 24s [id=sha256:de707b1306d43065f013aa76e07e2730dc380dd813e45cfd4d36a3cd54fc195dnginx:latest]
 docker_container.nginx: Creating...
-docker_container.nginx: Creation complete after 1s [id=371942c14a770ee2c297378c50b533eaf9c84a7eba65d12d96df652980ce926b]
+docker_container.nginx: Creation complete after 1s [id=0ce5f7aa9684dbf5d448c015944b2a146bffada67171da6f5bfde4ccf2b1c444]
 
 Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
 
